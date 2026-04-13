@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <h1>User Dashboard</h1>
+      <button id="darkBtn">🌙</button>
+    </nav>
+
+    <div class="controls">
+      <input type="text" id="search" placeholder="Search by name..." />
+
+      <select id="filter">
+        <option value="all">All</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+      </select>
+    </div>
+
+    <div id="loader" class="loader">
+      <div class="spinner"></div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+
+    <div class="pagination">
+      <button id="prev">Prev</button>
+      <button id="next">Next</button>
+    </div>
+
+    <div class="modal" id="modal">
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
